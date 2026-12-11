@@ -18,6 +18,12 @@ Claude ──(MCP)──> github-mcp ──(REST, token seu)──> api.github.c
 
 > **Atenção:** o token que você configura define o poder real deste servidor. Comece com um token fine-grained **somente leitura**. Issues, PRs, commits e arquivos são conteúdo de terceiros e podem tentar enganar o agente. Leia o [SECURITY.md](SECURITY.md) antes de ligar a escrita.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Criar repositório, subir arquivos e acompanhar o CI exigia sair da conversa e ir para o terminal ou para o site. | Repositórios, arquivos, PRs e Actions pela conversa. Leitura livre; a escrita vem desligada e passa por prévia e confirmação. |
+
 ## Três níveis de poder
 
 | Nível | Como ligar | O que permite |
